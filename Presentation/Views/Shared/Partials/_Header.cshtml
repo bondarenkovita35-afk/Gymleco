@@ -1,0 +1,22 @@
+﻿<header>
+    <div class="container">
+        <div class="logo">
+            <a href="/"><img src="~/images/logotype.svg" alt=""></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li class="nav-link"><a asp-controller="FitnessCenters" asp-action="Index">Fitness centers</a></li>
+                <li class="nav-link"><a asp-controller="Memberships" asp-action="Index">Memberships</a></li>
+                <li class="nav-link"><a asp-controller="Training" asp-action="Pt">Training</a></li>
+                <li class="nav-link"><a asp-controller="CustomerService" asp-action="Index">Customer Service</a></li>
+                <li class="nav-link"><a asp-controller="Store" asp-action="Index">Store</a></li>
+            </ul>
+        </nav>
+        <div class="account-navbar">
+            <ul class="nav-links">
+                <li class="nav-link"><a asp-controller="Auth" asp-action="SignUp">Become member</a></li>
+                <li class="nav-link"><a asp-controller="Auth" asp-action="SignIn">Sign In</a></li>
+            </ul>
+        </div>
+    </div>
+</header>

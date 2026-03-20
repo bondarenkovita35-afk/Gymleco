@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Lager_1" data-name="Lager 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 189.92 50">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #080517;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #d5eb45;
+      }
+
+      .cls-3 {
+        fill: #fff;
+        font-family: OxaniumRoman-SemiBold, Oxanium;
+        font-size: 28px;
+        font-variation-settings: 'wght' 600;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+  <path class="cls-2" d="M50,25c0,13.81-11.19,25-25,25S0,38.81,0,25,11.19,0,25,0s25,11.19,25,25Z"/>
+  <path class="cls-1" d="M33.4,31.49l-14.89-14.89-1.9,1.9,14.89,14.89,1.9-1.9Z"/>
+  <path class="cls-1" d="M21.22,14.5l-2.9-2.9-6.72,6.72,2.9,2.9,6.72-6.72Z"/>
+  <path class="cls-1" d="M16.75,13.16l-2.16-2.16-3.58,3.58,2.16,2.16,3.58-3.58Z"/>
+  <path class="cls-1" d="M28.78,35.5l2.9,2.9,6.72-6.72-2.9-2.9-6.72,6.72Z"/>
+  <path class="cls-1" d="M33.25,36.84l2.16,2.16,3.58-3.58-2.16-2.16-3.58,3.58Z"/>
+  <path class="cls-1" d="M18.51,33.4l14.89-14.89-1.9-1.9-14.89,14.89,1.9,1.9Z"/>
+  <path class="cls-1" d="M35.5,21.22l2.9-2.9-6.72-6.72-2.9,2.9,6.72,6.72Z"/>
+  <path class="cls-1" d="M36.84,16.75l2.16-2.16-3.58-3.58-2.16,2.16,3.58,3.58Z"/>
+  <path class="cls-1" d="M14.49,28.78l-2.9,2.9,6.72,6.72,2.9-2.9-6.72-6.72Z"/>
+  <path class="cls-1" d="M13.16,33.25l-2.16,2.16,3.58,3.58,2.16-2.16-3.58-3.58Z"/>
+  <text class="cls-3" transform="translate(60.33 34.66)"><tspan x="0" y="0">GYMLECO</tspan></text>
+</svg>
